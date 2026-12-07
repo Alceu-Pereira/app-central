@@ -1,6 +1,7 @@
-import { CheckCircle2, Wallet } from 'lucide-react';
+import { CheckCircle2, NotebookPen, Wallet } from 'lucide-react';
 import HabitosApp from './habitos/index.jsx';
 import FinancasApp from './financas/index.jsx';
+import AnotacoesApp from './anotacoes/index.jsx';
 
 /**
  * Lista central de subapps do App Central.
@@ -32,5 +33,15 @@ export const subapps = [
     corIcone: 'bg-sky-500/15 text-sky-400 border-sky-500/30',
     corCard: 'hover:border-sky-500/50',
     componente: FinancasApp,
+  },
+  {
+    id: 'anotacoes',
+    nome: 'Anotações',
+    descricao: 'Anote rápido e encontre tudo com pastas, tags e links.',
+    rota: '/anotacoes',
+    icone: NotebookPen,
+    corIcone: 'bg-amber-500/15 text-amber-400 border-amber-500/30',
+    corCard: 'hover:border-amber-500/50',
+    componente: AnotacoesApp,
   },
 ];
